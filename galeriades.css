@@ -1,0 +1,96 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.slider-container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+
+.slider-for {
+    margin-bottom: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.slider-for img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+.slider-nav {
+    margin: 0 auto;
+    max-width: 80%;
+}
+
+.slider-nav div {
+    padding: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.slider-nav img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.slider-nav .slick-current img {
+    opacity: 1;
+    border: 2px solid #3498db;
+}
+
+
+.slick-prev:before, 
+.slick-next:before {
+    color: #3498db;
+    font-size: 24px;
+}
+
+
+.slick-dots li button:before {
+    font-size: 12px;
+    color: #3498db;
+}
+
+.slick-dots li.slick-active button:before {
+    color: #2980b9;
+}
+
+
+@media (max-width: 768px) {
+    .slider-nav {
+        max-width: 95%;
+    }
+    
+    .slider-nav img {
+        height: 60px;
+    }
+}

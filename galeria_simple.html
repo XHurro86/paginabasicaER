@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imágenes Simple</title>
+    <link rel="stylesheet" href="css/galeriasimp.css">
+</head>
+<body>
+    <h1>Galería de Imágenes</h1>
+    
+    <div class="gallery-container">
+       
+        <div class="gallery">
+            <img src="imagen/imgm1.jpg" alt="Imagen 1" onclick="openModal(this)">
+            <img src="imagen/imgm2.jpg" alt="Imagen 2" onclick="openModal(this)">
+            <img src="imagen/imgm3.jpg" alt="Imagen 3" onclick="openModal(this)">
+            <img src="imagen/imgm4.jpg" alt="Imagen 4" onclick="openModal(this)">
+            <img src="imagen/imgm5.jpg" alt="Imagen 5" onclick="openModal(this)">
+            <img src="imagen/imgm6.jpg" alt="Imagen 6" onclick="openModal(this)">
+        </div>
+    </div>
+
+    
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="fullImage">
+        <div class="caption" id="caption"></div>
+    </div>
+
+    <script src="js/galeriasimp.js"></script>
+</body>
+</html>

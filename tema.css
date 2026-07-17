@@ -1,0 +1,55 @@
+
+       
+        .dark-theme {
+            background-color: #222;
+            color: #f0f0f0;
+        }
+        
+        .dark-theme header {
+            background-color: #111;
+        }
+        
+        .dark-theme .menu {
+            background-color: #111;
+        }
+        
+        .dark-theme footer {
+            background-color: #111;
+            color: #f0f0f0;
+        }
+        
+        .dark-theme .footer-section {
+            border-color: #444;
+        }
+        
+        
+        :root {
+            --bg-color: #fff;
+            --text-color: #333;
+            --header-bg: #f8f8f8;
+            --menu-bg: #f8f8f8;
+            --footer-bg: #f8f8f8;
+            --border-color: #ddd;
+        }
+        
+        .light-theme {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        
+        .light-theme header {
+            background-color: var(--header-bg);
+        }
+        
+        .light-theme .menu {
+            background-color: var(--menu-bg);
+        }
+        
+        .light-theme footer {
+            background-color: var(--footer-bg);
+            color: var(--text-color);
+        }
+        
+        .light-theme .footer-section {
+            border-color: var(--border-color);
+        }

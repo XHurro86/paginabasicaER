@@ -1,0 +1,199 @@
+
+.biografia-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.biografia-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.biografia-header h1 {
+    font-size: 2.8rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.biografia-header .subtitulo {
+    font-size: 1.2rem;
+    color: #666;
+    font-style: italic;
+}
+
+.biografia-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.biografia-img {
+    flex: 1;
+    min-width: 300px;
+}
+
+.biografia-img img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.img-caption {
+    text-align: center;
+    margin-top: 1rem;
+    font-style: italic;
+    color: #666;
+}
+
+.biografia-texto {
+    flex: 2;
+    min-width: 300px;
+}
+
+.biografia-texto h2 {
+    color: #ff6b6b;
+    margin: 2rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.biografia-texto p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.premios {
+    margin-left: 2rem;
+    margin-bottom: 2rem;
+}
+
+.premios li {
+    margin-bottom: 0.5rem;
+}
+
+.cita {
+    background-color: #f8f8f8;
+    padding: 2rem;
+    border-left: 4px solid #ff6b6b;
+    margin: 2rem 0;
+}
+
+.cita blockquote {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.cita cite {
+    font-weight: bold;
+}
+
+/* Estilos para la sección del equipo */
+.equipo {
+    margin: 4rem 0;
+}
+
+.equipo h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #333;
+}
+
+.equipo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.miembro {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.miembro:hover {
+    transform: translateY(-10px);
+}
+
+.miembro img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #ff6b6b;
+}
+
+.miembro h3 {
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.miembro p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos para la sección de valores */
+.valores {
+    margin: 4rem 0;
+}
+
+.valores h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #333;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.valor {
+    text-align: center;
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.valor i {
+    font-size: 2.5rem;
+    color: #ff6b6b;
+    margin-bottom: 1rem;
+}
+
+.valor h3 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.valor p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .biografia-content {
+        flex-direction: column;
+    }
+    
+    .biografia-img, .biografia-texto {
+        flex: none;
+        width: 100%;
+    }
+    
+    .equipo-grid, .valores-grid {
+        grid-template-columns: 1fr;
+    }
+}
